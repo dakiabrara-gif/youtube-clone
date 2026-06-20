@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-brands fa-youtube"></i>
+            <span>YouTube</span>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search videos...">
+            <button id="searchBtn">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+
+        <div class="profile">
+            <i class="fas fa-user"></i>
+        </div>
+
+    </header>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <ul>
+                <li><i class="fas fa-home"></i> Home</li>
+                <li><i class="fas fa-bolt"></i> Shorts</li>
+                <li><i class="fas fa-play-circle"></i> Subscriptions</li>
+                <li><i class="fas fa-photo-film"></i> Library</li>
+                <li><i class="fas fa-clock-rotate-left"></i> History</li>
+            </ul>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+
+            <div class="video-grid" id="videoGrid">
+
+                <!-- Video 1 -->
+                <div class="video-card" data-title="Learn HTML Full Course">
+                    <div class="thumbnail">
+                        <img src="https://picsum.photos/400/225?random=1" alt="HTML Course">
+                        <span class="duration">12:45</span>
+                    </div>
+
+                    <div class="video-info">
+                        <h3>Learn HTML Full Course</h3>
+                        <p>Code Academy</p>
+                        <span>1.2M views • 2 weeks ago</span>
+                    </div>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="video-card" data-title="CSS Animation Tutorial">
+                    <div class="thumbnail">
+                        <img src="https://picsum.photos/400/225?random=2" alt="CSS Tutorial">
+                        <span class="duration">08:21</span>
+                    </div>
+
+                    <div class="video-info">
+                        <h3>CSS Animation Tutorial</h3>
+                        <p>Design Hub</p>
+                        <span>890K views • 1 month ago</span>
+                    </div>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="video-card" data-title="JavaScript Crash Course">
+                    <div class="thumbnail">
+                        <img src="https://picsum.photos/400/225?random=3" alt="JavaScript Course">
+                        <span class="duration">25:10</span>
+                    </div>
+
+                    <div class="video-info">
+                        <h3>JavaScript Crash Course</h3>
+                        <p>Dev World</p>
+                        <span>2.4M views • 5 days ago</span>
+                    </div>
+                </div>
+
+                <!-- Video 4 -->
+                <div class="video-card" data-title="React JS Project">
+                    <div class="thumbnail">
+                        <img src="https://picsum.photos/400/225?random=4" alt="React JS">
+                        <span class="duration">18:42</span>
+                    </div>
+
+                    <div class="video-info">
+                        <h3>React JS Project</h3>
+                        <p>Frontend Master</p>
+                        <span>670K views • 3 weeks ago</span>
+                    </div>
+                </div>
+
+                <!-- Video 5 -->
+                <div class="video-card" data-title="Build Netflix Clone">
+                    <div class="thumbnail">
+                        <img src="https://picsum.photos/400/225?random=5" alt="Netflix Clone">
+                        <span class="duration">32:15</span>
+                    </div>
+
+                    <div class="video-info">
+                        <h3>Build Netflix Clone</h3>
+                        <p>Tech Studio</p>
+                        <span>3.1M views • 4 months ago</span>
+                    </div>
+                </div>
+
+                <!-- Video 6 -->
+                <div class="video-card" data-title="Python for Beginners">
+                    <div class="thumbnail">
+                        <img src="https://picsum.photos/400/225?random=6" alt="Python Course">
+                        <span class="duration">15:08</span>
+                    </div>
+
+                    <div class="video-info">
+                        <h3>Python for Beginners</h3>
+                        <p>Programming Pro</p>
+                        <span>980K views • 6 days ago</span>
+                    </div>
+                </div>
+
+                <!-- Video 7 -->
+                <div class="video-card" data-title="UI UX Design Tips">
+                    <div class="thumbnail">
+                        <img src="https://picsum.photos/400/225?random=7" alt="UI UX">
+                        <span class="duration">10:33</span>
+                    </div>
+
+                    <div class="video-info">
+                        <h3>UI UX Design Tips</h3>
+                        <p>Creative Minds</p>
+                        <span>450K views • 2 months ago</span>
+                    </div>
+                </div>
+
+                <!-- Video 8 -->
+                <div class="video-card" data-title="Node JS Backend Tutorial">
+                    <div class="thumbnail">
+                        <img src="https://picsum.photos/400/225?random=8" alt="Node JS">
+                        <span class="duration">22:50</span>
+                    </div>
+
+                    <div class="video-info">
+                        <h3>Node JS Backend Tutorial</h3>
+                        <p>Backend Guru</p>
+                        <span>720K views • 1 week ago</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
